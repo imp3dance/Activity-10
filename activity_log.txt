@@ -1,0 +1,102 @@
+
+Welcome to
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+
+Set Hostname: imp3dance
+
+Select Connection Type:
+1. Ethernet
+2. WLAN
+Enter choice (1 or 2): 1
+Set IP Address (Class A only): 10.0.0.1
+Subnet Mask: 255.0.0.0
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+[Active Website]
+https://www.sinrevilo.moc
+https://www.xeno-byte.moc
+https://www.gi4nt-tcr.moc
+
+Welcome to the adoVM CTM Terminal Simulator. Type 'help' for commands.
+
+imp3dance@adoVM-$: ip a
+Ethernet -> 10.0.0.1
+imp3dance@adoVM-$: hostname -I
+imp3dance 10.0.0.1
+imp3dance@adoVM-$: ping 8.8.8.8
+Reply from 8.8.8.8: bytes=32 time=22ms TTL=64
+Reply from 8.8.8.8: bytes=32 time=39ms TTL=64
+Reply from 8.8.8.8: bytes=32 time=37ms TTL=64
+Reply from 8.8.8.8: bytes=32 time=28ms TTL=64
+imp3dance@adoVM-$: traceroute 8.8.8.8
+
+traceroute to 8.8.8.8, 30 hops max, 60 byte packets
+
+1       192.168.1.11 (LAN Gateway)  9 ms  39 ms  68 ms
+2       192.168.1.182 (LAN Gateway)  24 ms  21 ms  115 ms
+3       10.0.3.37 (ISP Core Router)  20 ms  34 ms  101 ms
+4       10.0.4.178 (ISP Core Router)  5 ms  44 ms  52 ms
+5       * * * Request timed out
+6       191.223.26.79 (External Network)  7 ms  58 ms  36 ms
+
+Trace complete.
+imp3dance@adoVM-$: nslookup google.com
+Unknown host
+imp3dance@adoVM-$: dig google.com
+; <<>> DiG 9.18.0 <<>> google.com
+;; global options: +cmd
+
+;; status: NXDOMAIN
+imp3dance@adoVM-$: nmap 10.0.0.5
+Host seems down or not found.
+imp3dance@adoVM-$: nmap -sV 10.0.0.5
+Host seems down or not found.
+imp3dance@adoVM-$: nmap -A 10.0.0.5
+Host seems down or not found.
+imp3dance@adoVM-$: tcpdump -i Ethernet
+
+listening on Ethernet, link-type EN10MB (Ethernet), capture size 262144 bytes
+
+22:43:24 IP 192.168.1.68.443 > 192.168.1.129.443: Flags [S], seq 8587, win 64240, length 0
+22:43:25 IP 192.168.1.53 > 192.168.1.99: ICMP echo request, id 2494, seq 2, length 64
+22:43:25 IP 192.168.1.69.22 > 192.168.1.210.22: UDP, length 25
+22:43:26 IP 192.168.1.14.22 > 192.168.1.199.22: UDP, length 56
+22:43:26 IP 192.168.1.147 > 192.168.1.59: ICMP echo request, id 4806, seq 5, length 64
+22:43:27 IP 192.168.1.240.443 > 192.168.1.190.443: UDP, length 60
+22:43:27 IP 192.168.1.187.53 > 192.168.1.55.53: UDP, length 87
+22:43:28 IP 192.168.1.222 > 192.168.1.108: ICMP echo request, id 4144, seq 8, length 64
+imp3dance@adoVM-$: arp-scan --localnet
+You don't have admin privileges to invoke this command
+imp3dance@adoVM-$: sudo arp-scan --localnet
+
+Scanning local network...
+
+192.168.1.144    04:1A:69:E3:43:F1  HP-Desktop (IP Camera)
+192.168.1.246    8C:CA:7C:31:B7:6A  Samsung-TV (Printer)
+192.168.1.123    5C:D7:79:FA:39:7A  SmartLight-01 (IP Camera)
+192.168.1.143    2B:56:4A:0F:77:8A  iPad-Pro (Smart TV)
+192.168.1.19     CA:E7:6F:22:B4:07  CCTV-Cam01 (Smart Bulb)
+192.168.1.237    32:7E:73:16:B7:3E  Lenovo-ThinkPad (Router)
+192.168.1.155    FD:3D:8E:3A:39:82  iPad-Pro (IP Camera)
+192.168.1.53     37:B8:1B:25:1C:EB  Samsung-TV (MacBook)
+192.168.1.98     98:6E:3D:54:E8:52  Galaxy-S21 (Android Phone)
+192.168.1.85     12:AF:B8:91:31:D5  Galaxy-S21 (Android Phone)
+imp3dance@adoVM-$: ls
+
+File Listing:
+activity_log.txt
+activity_real.txt
+activity_10_log.txt
+
+imp3dance@adoVM-$: cat activity_log.txt
+It's a prank!
+imp3dance@adoVM-$: wget http://example.com/payload.bin
+File not found.
+imp3dance@adoVM-$:
